@@ -7,9 +7,9 @@ import { GOOD, root, rules, site } from "./helpers.ts";
 
 const style = (css: string): Record<string, string> => ({ "<!--HEAD-->": `<style>${css}</style>` });
 
-test("a good page and the filled example have no findings", (t) => {
+test("a good page and the filled examples have no findings", (t) => {
   assert.deepEqual(rules(t), []);
-  assert.deepEqual(checkSite(join(root, "examples/site"), { budgetKb: 500 }).findings, []);
+  for (const name of ["site", "slides"]) assert.deepEqual(checkSite(join(root, "examples", name), { budgetKb: 500 }).findings, [], name);
 });
 
 test("weight: the page budget counts local files once, and a single heavy image is named", (t) => {

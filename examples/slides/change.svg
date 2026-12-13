@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300">
+  <rect width="880" height="300" fill="#ffffff"/>
+  <g font-family="ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="19" fill="#12161c">
+    <rect x="30" y="118" width="360" height="38" rx="6" fill="#dfe8ff"/>
+    <text x="46" y="84">## What changed</text><text x="46" y="143">- Search is faster</text><text x="46" y="188">- Old queries still work</text>
+    <text x="46" y="246" fill="#505b69">Note: show the search box</text>
+  </g>
+  <path d="M415 150h52" stroke="#1d4fd8" stroke-width="5"/><path d="M462 137l24 13-24 13z" fill="#1d4fd8"/>
+  <g font-family="system-ui, sans-serif">
+    <rect x="510" y="36" width="340" height="228" rx="12" fill="#10141f"/>
+    <text x="542" y="96" font-size="28" font-weight="700" fill="#f3f1ea">What changed</text>
+    <g fill="#f2b34c"><circle cx="549" cy="138" r="5"/><circle cx="549" cy="178" r="5"/></g>
+    <g font-size="21" fill="#f3f1ea"><text x="568" y="145">Search is faster</text><text x="568" y="185">Old queries still work</text></g>
+  </g>
+</svg>

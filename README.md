@@ -8,7 +8,12 @@ Your coding agent starts from a page in plain HTML and CSS, fills in your facts,
 
 ![The top of the example page](examples/site/preview.png)
 
-The picture shows [examples/site](examples/site/index.html), made with `init` and filled with text about this repo.
+There are two example pages, both made with `init` and filled with true facts:
+
+- [examples/site](examples/site/index.html), in the picture, is about this repo and keeps the look that `init` writes.
+- [examples/slides](examples/slides/index.html) is about [agent-slides-skill](https://github.com/NHTanvir/agent-slides-skill). It has other colours and fonts, a section with a quote and a measured number, and all six motion recipes.
+
+To look at one, run `node skills/landing-page/scripts/landing-page.mjs serve examples/slides`.
 
 ## Install
 
@@ -80,7 +85,11 @@ The sections hold no sample customers, quotes or numbers. Everything that needs 
 
 ### How do I add scroll animations without JavaScript?
 
-Use [CSS scroll-driven animations](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll-driven_animations) inside `@supports (animation-timeline: view())` and `@media (prefers-reduced-motion: no-preference)`. Browsers without them show the finished page. The recipe is in [motion.md](skills/landing-page/reference/motion.md), and `init` writes it.
+Use [CSS scroll-driven animations](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll-driven_animations) inside `@supports (animation-timeline: view())` and `@media (prefers-reduced-motion: no-preference)`. Browsers without them show the finished page. [motion.md](skills/landing-page/reference/motion.md) has six recipes: blocks that move in, cards that follow each other, a progress line, a picture that grows, a background that drifts, and a line under a header that stays. `init` writes the first one.
+
+### Why is there no JavaScript fallback for older browsers?
+
+Because nothing is missing without it. The motion is decoration, and a browser without scroll timelines shows the same text and pictures at once. A fallback would need a script that hides content first and shows it again later. If that script is slow or fails, people see an empty page.
 
 ### Why is my AI-built landing page slow?
 
@@ -101,7 +110,7 @@ It listens on 127.0.0.1 and answers only to that address. Dotfiles like `.env`, 
 - Automatic checks find only a part of all accessibility problems. Try the page with a keyboard and a screen reader too.
 - `srcset`, `<picture>` sources, fonts and CSS images don't count for the page weight.
 - Links to other sites are not opened, and there is no hosting or form backend.
-- The page was viewed in Chrome on Linux, in light and dark mode and at phone width. Other browsers, Windows and macOS were not tested.
+- The example pages were viewed in Chrome on Linux, in light and dark mode and at phone width, and the six recipes were measured there. Other browsers, Windows and macOS were not tested. The behaviour without scroll timelines comes from the `@supports` rule and was not seen in an older browser.
 
 ## Contributing
 
