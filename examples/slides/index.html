@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>agent-slides-skill: slides from Markdown</title>
+  <meta name="description" content="Let your coding agent write the talk in Markdown and build one HTML file and a PDF. A linter finds crowded slides first.">
+  <link rel="canonical" href="https://github.com/NHTanvir/agent-slides-skill">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.com/NHTanvir/agent-slides-skill">
+  <meta property="og:title" content="agent-slides-skill: slides from Markdown">
+  <meta property="og:description" content="Let your coding agent write the talk in Markdown and build one HTML file and a PDF. A linter finds crowded slides first.">
+  <meta property="og:image" content="https://raw.githubusercontent.com/NHTanvir/landing-page-skill/develop/examples/slides/themes.png">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "agent-slides-skill",
+      "url": "https://github.com/NHTanvir/agent-slides-skill"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I export the slides as a PDF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, with the Chrome, Chromium or Edge that you already have. Without one, you can print the HTML file to a PDF yourself."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can it open my PowerPoint file?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It starts from Markdown and writes HTML and PDF."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I change the colours?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. There are four themes, and you can set your own colours at the top of the file. The linter checks the contrast."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work without an agent?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You can write the Markdown yourself and run the same commands."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="progress" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header stuck">
+    <div class="wrap">
+      <a class="name" href="#top">agent-slides-skill</a>
+      <nav aria-label="Main">
+        <a href="#steps">How it works</a>
+        <a href="#features">Features</a>
+        <a href="#faq">Questions</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap split">
+        <div>
+          <h1 id="hero-title">Your next talk starts as a text file</h1>
+          <p class="lead">A skill for coding agents that turns Markdown into one HTML file with your slides, and into a PDF.</p>
+          <p class="actions">
+            <a class="button" data-cta="primary" href="https://github.com/NHTanvir/agent-slides-skill#install">Install the slides skill</a>
+            <a class="button-plain" href="#steps">See how it works</a>
+          </p>
+          <p class="small">Free and open source under the MIT license. Needs Node.js 22.18.</p>
+        </div>
+        <img src="themes.png" width="1280" height="736" fetchpriority="high" alt="Four slides of one deck: a dark title slide, a white slide with a diagram, a cream slide with two columns and a black slide with a table">
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap narrow reveal">
+        <h2>One small change, and the agent writes everything again</h2>
+        <p>When an agent writes slides as HTML, the text sits between hundreds of tags. Changing one sentence means asking for a new version, and then looking at every slide again.</p>
+        <p>With a source file, the sentence is one line. You change it, build again, and the other slides stay the same.</p>
+        <img class="grow" src="change.svg" width="880" height="300" loading="lazy" alt="One changed line in a Markdown file, and the same line on the finished slide">
+      </div>
+    </section>
+
+    <section id="steps">
+      <div class="wrap">
+        <h2>From notes to slides</h2>
+        <ol class="steps">
+          <li class="reveal">
+            <h3>Say what the talk is about</h3>
+            <p>Your agent reads your notes or files and writes a short text file with one idea per slide.</p>
+          </li>
+          <li class="reveal">
+            <h3>Read the Markdown</h3>
+            <p>Change a word yourself, or ask for another slide. Every change is easy to see.</p>
+          </li>
+          <li class="reveal">
+            <h3>Open the deck</h3>
+            <p>One command checks the slides and builds the HTML file. Add an option for the PDF.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="features" class="panel">
+      <div class="wrap">
+        <h2>Made for the moment when you present</h2>
+        <ul class="grid stagger">
+          <li>
+            <h3>It works without a network</h3>
+            <p>Pictures, styles and script are inside the HTML file. It opens from a USB stick.</p>
+          </li>
+          <li>
+            <h3>People in the last row can read it</h3>
+            <p>The linter names slides with too many words and colours with weak contrast. There is a theme for weak projectors.</p>
+          </li>
+          <li>
+            <h3>You have notes that others do not see</h3>
+            <p>Press N to show the notes of the current slide. They are in the file, so keep secrets out.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="drift"><img src="band.svg" width="1600" height="500" alt="" loading="lazy"></div>
+
+    <section aria-labelledby="proof-title">
+      <div class="wrap split reveal">
+        <figure>
+          <blockquote><p>Markdown is intended to be as easy-to-read and easy-to-write as is feasible.</p></blockquote>
+          <figcaption>John Gruber, <a href="https://daringfireball.net/projects/markdown/syntax">Markdown syntax</a></figcaption>
+        </figure>
+        <div>
+          <h2 id="proof-title">9 slides in 16 KB</h2>
+          <p>That is the size of the HTML file of the example deck, with its styles, its script and one drawing inside. Measured with version 0.1.0 on 13 December 2026.</p>
+          <p class="small"><a href="https://github.com/NHTanvir/agent-slides-skill/blob/develop/examples/deck.md">Markdown of the example deck</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap narrow">
+        <h2>Questions</h2>
+        <details>
+          <summary>Can I export the slides as a PDF?</summary>
+          <p>Yes, with the Chrome, Chromium or Edge that you already have. Without one, you can print the HTML file to a PDF yourself.</p>
+        </details>
+        <details>
+          <summary>Can it open my PowerPoint file?</summary>
+          <p>No. It starts from Markdown and writes HTML and PDF.</p>
+        </details>
+        <details>
+          <summary>Can I change the colours?</summary>
+          <p>Yes. There are four themes, and you can set your own colours at the top of the file. The linter checks the contrast.</p>
+        </details>
+        <details>
+          <summary>Does it work without an agent?</summary>
+          <p>Yes. You can write the Markdown yourself and run the same commands.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="final">
+      <div class="wrap narrow">
+        <h2>Write the talk, not the tags</h2>
+        <p class="lead">Your deck is a Markdown file, so you keep your text if you stop using the tool.</p>
+        <p class="actions"><a class="button" data-cta="primary" href="https://github.com/NHTanvir/agent-slides-skill#install">Install the slides skill</a></p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>agent-slides-skill</p>
+      <p class="small">MIT license. <a href="https://github.com/NHTanvir/agent-slides-skill/issues">Report a problem</a></p>
+    </div>
+  </footer>
+</body>
+</html>
