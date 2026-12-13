@@ -1,0 +1,9 @@
+{
+  "name": "landing-page",
+  "version": "0.1.0",
+  "description": "Build fast, accessible landing pages with plain HTML and CSS, and check them.",
+  "author": { "name": "NHTanvir", "url": "https://github.com/NHTanvir" },
+  "homepage": "https://github.com/NHTanvir/landing-page-skill",
+  "repository": "https://github.com/NHTanvir/landing-page-skill",
+  "license": "MIT"
+}
