@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>landing-page-skill: checked landing pages</title>
+  <meta name="description" content="A skill and a command line tool that help coding agents write fast, accessible landing pages in plain HTML and CSS.">
+  <link rel="canonical" href="https://github.com/NHTanvir/landing-page-skill">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.com/NHTanvir/landing-page-skill">
+  <meta property="og:title" content="landing-page-skill: checked landing pages">
+  <meta property="og:description" content="A skill and a command line tool that help coding agents write fast, accessible landing pages in plain HTML and CSS.">
+  <meta property="og:image" content="https://raw.githubusercontent.com/NHTanvir/landing-page-skill/develop/examples/site/preview.png">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "landing-page-skill",
+      "url": "https://github.com/NHTanvir/landing-page-skill"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does the page need JavaScript?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The menu, the questions and the motion are HTML and CSS."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I check a page that I already have?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Point the checker at an HTML file or a folder. It reads the files and changes nothing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work with React or Astro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It writes plain HTML and CSS. You can run the checker on the built folder of another tool if that folder has HTML files."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it send my page anywhere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It runs on your computer and makes no requests."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="name" href="#top">landing-page-skill</a>
+      <nav aria-label="Main">
+        <a href="#features">Features</a>
+        <a href="#steps">How it works</a>
+        <a href="#faq">Questions</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap split">
+        <div>
+          <h1 id="hero-title">Landing pages that pass their own review</h1>
+          <p class="lead">A skill for coding agents that writes the page in plain HTML and CSS, and a checker that names each problem it finds with its line.</p>
+          <p class="actions">
+            <a class="button" data-cta="primary" href="https://github.com/NHTanvir/landing-page-skill#install">Install the skill</a>
+            <a class="button-plain" href="#features">See what it checks</a>
+          </p>
+          <p class="small">Free and open source under the MIT license. Needs Node.js 22.18.</p>
+        </div>
+        <img src="hero.svg" width="960" height="720" fetchpriority="high" alt="A drawing of a simple web page with a headline, a button and two panels">
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap narrow reveal">
+        <h2>The page looks done, but is it?</h2>
+        <p>An agent writes a page in a few minutes. Then somebody has to find the image without a size, the button that goes nowhere and the grey text that nobody can read.</p>
+        <p>A screenshot hides most of that. These problems are in the code, so that is where this tool looks.</p>
+      </div>
+    </section>
+
+    <section id="features" class="panel">
+      <div class="wrap">
+        <h2>What you get</h2>
+        <ul class="grid">
+          <li class="reveal">
+            <h3>A page that loads fast</h3>
+            <p>One HTML file, one stylesheet and no framework. The checker adds up the files and compares them with a budget.</p>
+          </li>
+          <li class="reveal">
+            <h3>A page that more people can use</h3>
+            <p>It tests headings, labels, alt text and link names, and the colour contrast in light and dark mode.</p>
+          </li>
+          <li class="reveal">
+            <h3>Motion that stays optional</h3>
+            <p>Sections move in with CSS scroll timelines. With reduced motion, or in a browser without them, everything is simply there.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="steps">
+      <div class="wrap">
+        <h2>From brief to page</h2>
+        <ol class="steps">
+          <li class="reveal">
+            <h3>Describe the product</h3>
+            <p>The skill asks who the page is for and what people should do on it. Then it picks the sections.</p>
+          </li>
+          <li class="reveal">
+            <h3>Fill in the facts</h3>
+            <p>Every fact starts as a marked placeholder. The checker lists the ones that are still there.</p>
+          </li>
+          <li class="reveal">
+            <h3>Fix the findings</h3>
+            <p>Each finding has a file, a line and a reason. The page is ready when there are none.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap narrow">
+        <h2>Questions</h2>
+        <details>
+          <summary>Does the page need JavaScript?</summary>
+          <p>No. The menu, the questions and the motion are HTML and CSS.</p>
+        </details>
+        <details>
+          <summary>Can I check a page that I already have?</summary>
+          <p>Yes. Point the checker at an HTML file or a folder. It reads the files and changes nothing.</p>
+        </details>
+        <details>
+          <summary>Does it work with React or Astro?</summary>
+          <p>It writes plain HTML and CSS. You can run the checker on the built folder of another tool if that folder has HTML files.</p>
+        </details>
+        <details>
+          <summary>Does it send my page anywhere?</summary>
+          <p>No. It runs on your computer and makes no requests.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="final">
+      <div class="wrap narrow">
+        <h2>Let the checker find it first</h2>
+        <p class="lead">The skill is one folder. Delete it, and it is gone.</p>
+        <p class="actions"><a class="button" data-cta="primary" href="https://github.com/NHTanvir/landing-page-skill#install">Install the skill</a></p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>landing-page-skill</p>
+      <p class="small">MIT license. <a href="https://github.com/NHTanvir/landing-page-skill/issues">Report a problem</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,51 @@
+{
+  "name": "landing-page-skill",
+  "version": "0.1.0",
+  "description": "landing-page-skill is a TypeScript skill and CLI that helps AI agents build fast, accessible, SEO-ready landing pages.",
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "ai-agents",
+    "web-design",
+    "landing-page",
+    "scroll-animation",
+    "scroll-driven-animations",
+    "css",
+    "core-web-vitals",
+    "seo",
+    "accessibility",
+    "json-ld",
+    "codex",
+    "skill-md",
+    "typescript"
+  ],
+  "homepage": "https://github.com/NHTanvir/landing-page-skill",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NHTanvir/landing-page-skill.git"
+  },
+  "license": "MIT",
+  "author": "NHTanvir",
+  "type": "module",
+  "bin": {
+    "landing-page-skill": "skills/landing-page/scripts/landing-page.mjs"
+  },
+  "files": [
+    "skills"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "esbuild src/cli.ts --bundle --platform=node --format=esm --target=node22 --legal-comments=inline --outfile=skills/landing-page/scripts/landing-page.mjs",
+    "typecheck": "tsc",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "check": "npm run -s typecheck && npm run -s build && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2",
+    "parse5": "8.1.1"
+  }
+}
