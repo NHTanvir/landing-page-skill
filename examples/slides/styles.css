@@ -1,0 +1,144 @@
+/* Change the colours here. `landing-page check` tests the contrast in light and dark mode. */
+:root {
+  color-scheme: light dark;
+  --page: #ffffff;
+  --panel: #eef2f8;
+  --text: #12161c;
+  --muted: #505b69;
+  --line: #d3dae5;
+  --accent: #1d4fd8;
+  --on-accent: #ffffff;
+  --heading: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #10141f;
+    --panel: #1a2132;
+    --text: #f1f2f5;
+    --muted: #aab3c4;
+    --line: #343d52;
+    --accent: #f2b34c;
+    --on-accent: #1c1405;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-padding-top: 1.5rem; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--page); color: var(--text); font: 1.0625rem/1.6 var(--body); overflow-wrap: break-word; }
+h1, h2, h3 { font-family: var(--heading); line-height: 1.15; letter-spacing: -0.01em; text-wrap: balance; margin: 0 0 0.6em; }
+h1 { font-size: clamp(2.2rem, 1.4rem + 3.4vw, 3.9rem); margin-bottom: 0.4em; }
+h2 { font-size: clamp(1.7rem, 1.3rem + 1.6vw, 2.5rem); }
+h3 { font-size: 1.25rem; }
+p { margin: 0 0 1rem; }
+img { max-width: 100%; height: auto; display: block; border-radius: 0.75rem; }
+a { color: var(--accent); text-underline-offset: 0.2em; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+.wrap { width: min(100% - 2.5rem, 70rem); margin-inline: auto; }
+.narrow { max-width: 44rem; }
+.skip { position: absolute; left: -999rem; }
+.skip:focus { left: 1rem; top: 1rem; padding: 0.5rem 1rem; background: var(--accent); color: var(--on-accent); z-index: 1; }
+section { padding-block: clamp(3.5rem, 2.5rem + 4vw, 6.5rem); }
+.panel { background: var(--panel); color: var(--text); }
+.lead { font-size: 1.2rem; color: var(--muted); max-width: 38rem; }
+.small { font-size: 0.95rem; color: var(--muted); }
+.label { font: 600 1rem var(--body); color: var(--muted); letter-spacing: 0; }
+
+.site-header .wrap, .site-footer .wrap { display: flex; flex-wrap: wrap; gap: 0.75rem 2rem; align-items: center; justify-content: space-between; padding-block: 1.25rem; }
+.site-header nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+.site-header nav a { color: var(--text); text-decoration: none; padding-block: 0.35rem; }
+.site-header nav a:hover { text-decoration: underline; }
+.name { font: 700 1.2rem var(--heading); color: var(--text); text-decoration: none; }
+.site-footer { border-top: 1px solid var(--line); }
+.site-footer p { margin: 0; }
+
+.hero { padding-block: clamp(2rem, 1rem + 4vw, 4.5rem) clamp(1.5rem, 1rem + 1.5vw, 2.5rem); }
+.split { display: grid; gap: 2.5rem clamp(2rem, 5vw, 4.5rem); align-items: center; }
+@media (min-width: 52rem) { .split { grid-template-columns: 1.1fr 1fr; } }
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem 1rem; align-items: center; margin-top: 1.75rem; }
+.button, .button-plain { display: inline-block; padding: 0.8rem 1.35rem; border-radius: 0.5rem; border: 2px solid var(--accent); font-weight: 600; text-decoration: none; }
+.button { background: var(--accent); color: var(--on-accent); }
+.button-plain { background: var(--page); color: var(--accent); }
+.button:hover, .button-plain:hover { text-decoration: underline; }
+
+.grid, .steps, .logos { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
+.grid > li { background: var(--page); color: var(--text); border: 1px solid var(--line); border-radius: 0.75rem; padding: 1.5rem; }
+.grid p:last-child, .steps p:last-child { margin-bottom: 0; }
+.steps { counter-reset: step; gap: 2rem; }
+.steps > li { counter-increment: step; border-top: 2px solid var(--accent); padding-top: 1rem; }
+.steps > li::before { content: counter(step); font: 700 1.1rem var(--heading); color: var(--accent); }
+.steps h3 { margin-top: 0.4rem; }
+.logos { margin-top: 1rem; }
+.logos > li { color: var(--muted); font-weight: 600; }
+.price { font: 700 1.6rem var(--heading); }
+
+figure { margin: 0; }
+blockquote { margin: 0 0 1rem; padding-left: 1.25rem; border-left: 4px solid var(--accent); font: 1.4rem/1.45 var(--heading); }
+figcaption { color: var(--muted); }
+details { border-top: 1px solid var(--line); padding-block: 1rem; }
+details:last-of-type { border-bottom: 1px solid var(--line); }
+summary { cursor: pointer; font-weight: 600; }
+details p { margin: 0.75rem 0 0; color: var(--muted); }
+.final { background: var(--accent); color: var(--on-accent); text-align: center; }
+.final .lead { color: inherit; margin-inline: auto; }
+.final .actions { justify-content: center; }
+.final .button { background: var(--on-accent); color: var(--accent); border-color: var(--on-accent); }
+.final :focus-visible { outline-color: var(--on-accent); }
+
+/* Motion needs no JavaScript. Without scroll timelines, or with reduced motion, everything is simply there. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  @supports (animation-timeline: view()) {
+    .reveal { animation: reveal linear both; animation-timeline: view(); animation-range: entry 5% entry 70%; }
+  }
+}
+@keyframes reveal { from { opacity: 0; transform: translateY(1.5rem); } }
+
+.narrow .grow { margin-top: 2.5rem; border: 1px solid var(--line); }
+
+/* More motion. The recipes are in skills/landing-page/reference/motion.md. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .stagger > * { animation: stagger linear both; animation-timeline: view(); animation-range: entry 0% entry 50%; }
+    .stagger > :nth-child(3n + 2) { animation-range: entry 15% entry 70%; }
+    .stagger > :nth-child(3n) { animation-range: entry 30% entry 90%; }
+  }
+}
+@keyframes stagger { from { opacity: 0; transform: translateY(2.5rem); } }
+
+.progress { display: none; }
+@media screen and (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: scroll()) {
+    .progress { display: block; position: fixed; inset: 0 0 auto; z-index: 3; height: 3px; background: var(--accent); transform-origin: left; animation: progress linear both; animation-timeline: scroll(); }
+  }
+}
+@keyframes progress { from { transform: scaleX(0); } }
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .grow { animation: grow linear both; animation-timeline: view(); animation-range: entry 0% entry 100%; }
+  }
+}
+@keyframes grow { from { transform: scale(0.88); } }
+
+.drift { overflow: clip; }
+.drift img { width: 100%; height: clamp(10rem, 24vw, 20rem); object-fit: cover; border-radius: 0; }
+@media screen and (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .drift img { animation: drift linear both; animation-timeline: view(); }
+  }
+}
+@keyframes drift { from { transform: scale(1.25) translateY(-9%); } to { transform: scale(1.25) translateY(9%); } }
+
+@media (min-width: 52rem) {
+  html { scroll-padding-top: 6rem; }
+  .stuck { position: sticky; top: 0; z-index: 2; background: var(--page); color: var(--text); }
+  .stuck::after { content: ""; position: absolute; inset: auto 0 0; height: 1px; background: var(--line); }
+}
+@media screen and (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: scroll()) {
+    .stuck::after { animation: line linear both; animation-timeline: scroll(); animation-range: 0 6rem; }
+  }
+}
+@keyframes line { from { opacity: 0; } }
