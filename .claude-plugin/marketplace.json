@@ -1,0 +1,7 @@
+{
+  "name": "landing-page-skill",
+  "owner": { "name": "NHTanvir", "url": "https://github.com/NHTanvir" },
+  "plugins": [
+    { "name": "landing-page", "source": "./", "description": "Build fast, accessible landing pages with plain HTML and CSS, and check them.", "version": "0.1.0" }
+  ]
+}
